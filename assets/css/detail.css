@@ -1,0 +1,38 @@
+body {
+    background: #70e4ba;
+    font-family: "Segoe UI", sans-serif;
+}
+
+#detailCard {
+    max-width: 650px;
+    margin: auto;
+    border: none;
+    border-radius: 18px;
+    padding: 35px;
+    background: #5273be;
+    box-shadow: 0 4px 22px rgba(0, 0, 0, 0.12);
+    animation: fadeIn 0.4s ease;
+}
+
+#detailCard h3 {
+    font-weight: 800;
+    font-size: 26px;
+    color: #000000;
+}
+
+#detailCard p {
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.btn-secondary {
+    border-radius: 12px;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}

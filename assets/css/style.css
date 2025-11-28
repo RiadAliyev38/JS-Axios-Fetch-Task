@@ -1,0 +1,109 @@
+/* === Global Styles === */
+body {
+    background: #3377d0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+h2 {
+    font-weight: 700;
+    color: #333;
+}
+
+
+
+/* === GENERIC CARD BASE STYLE (əvvəlki koddan qalan) === */
+.card {
+    border: none;
+    border-radius: 16px;
+    background: #f2f2f7;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+
+
+/* === FORM STYLES === */
+#categoryForm input {
+    border-radius: 10px;
+    height: 48px;
+    border: 1px solid #435671;
+}
+
+#categoryForm button {
+    border-radius: 10px;
+    height: 48px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+/* === CATEGORY CARD CONTENT === */
+.card-title {
+    color: #222;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card-text {
+    color: #555;
+    font-size: 14px;
+}
+
+
+
+/* === BUTTONS === */
+.btn-info {
+    background-color: #0d6efd;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-info:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-danger {
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    opacity: 0.9;
+}
+
+
+
+/* === CARD HOVER EFFECT FOR CATEGORY GRID === */
+.col-md-4 .card {
+    transition: 0.25s;
+}
+
+.col-md-4 .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+#cardsContainer {
+    margin-top: 20px;
+}
+
+
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.col-md-4 {
+    animation: fadeIn 0.4s ease forwards;
+}
